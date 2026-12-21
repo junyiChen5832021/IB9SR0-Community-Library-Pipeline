@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Assignment data protection
+data/
+*.csv
+*.xlsx
+*.parquet
+*.twb
+*.twbx
+*.hyper
+data_dictionary.md
+config/settings.json
+ai_prompt_log*
