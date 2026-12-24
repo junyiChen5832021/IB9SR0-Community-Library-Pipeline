@@ -53,7 +53,7 @@
 | Any quality flag, excluding open status | Count unique loan IDs covered by the specified mask | 841 loans; 14.0167% of loans | Use unique counts and explain the review scope |
 | Unmatched member or item | Count unique loan IDs covered by the specified mask | 90 loans; 1.5000% of loans | Use unique counts and explain the review scope |
 | Unmatched member and item | Count unique loan IDs covered by the specified mask | 0 loans; 0.0000% of loans | Use unique counts and explain the review scope |
-| Fresh-session execution | Manual check: restart the session and run all cells in order | Completed without errors; repeated-run checks passed; 6,000 joined loans | Confirmed manually by reviewing the completed notebook outputs |
+| Fresh-session execution | Restart Colab and run all cells from the beginning | Previous manual check passed with 6,000 joined loans and 506 Gold rows. | Repeat this manual check after changing the notebook. |
 | Rejected input: Invalid date | Run a temporary invalid input and expect ValueError | Passed; Invalid date test: unreadable non-missing dates. | Keep the stopping check; source data unchanged |
 | Rejected input: Invalid amount | Run a temporary invalid input and expect ValueError | Passed; Invalid amount test: unreadable or non-finite amounts. | Keep the stopping check; source data unchanged |
 | Rejected input: Unknown age band | Run a temporary invalid input and expect ValueError | Passed; Unknown age test: labels are missing from the mapping. | Keep the stopping check; source data unchanged |
