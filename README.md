@@ -150,6 +150,14 @@ Both files had the same SHA-256 hash.
 
 Some checks use expected results from the 2025 dataset. These checks and the cleaning rules need to be reviewed before using different data.
 
+### 5.3 New-month test
+
+I added one January 2026 loan to a separate copy of the original data. The Gold table included the new month with one loan.
+
+I ran the pipeline twice with the same input and compared the Gold files using SHA-256. Both files had the same hash.
+
+These two additional checks are recorded separately from the 74 checks for the 2025 data.
+
 ## 6. Use of AI
 
 I used ChatGPT to help me understand Python, write and check parts of the code, solve problems and compare different suggestions.
