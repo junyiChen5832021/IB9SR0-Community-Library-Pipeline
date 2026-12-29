@@ -74,3 +74,12 @@
 | Zero-denominator investigation | Identify Gold groups without valid returns and reconcile their loan statuses. | One group had one open loan, no valid returns and an undefined late return rate. | Retain the borrowing count and explain the undefined rate in the dashboard. |
 | Source record traceability | Compare the selected loan with the original Bronze loan, item and member tables. | Member matched but item did not. The return date and fine were missing in Bronze. The loan was due 21 days after the reference date. | Retain the loan and unmatched item flag. Do not assume a missing fine means zero. |
 | Annual unmatched item review | Compare unmatched item counts and rates across months and branches. | 30 of 6000 loans were unmatched (0.50%), involving 27 distinct item IDs across all 12 months and eight branches. | Recommend reviewing the affected IDs and consider a 1% monthly alert threshold. |
+
+## Additional checks – New-month test
+
+These two checks were carried out separately using a copy of the original data. They are not included in the 74 checks for the 2025 dataset.
+
+| Check | Method | Result | Action |
+|---|---|---|---|
+| New borrowing month | Add one test loan for January 2026 and check the Gold table. | One Gold row and one loan appeared in January 2026. | Keep the new month in the summary. |
+| Repeated run with new data | Run the pipeline twice using the same test files and compare the Gold CSV files using SHA-256. | Both files had the same hash. | Keep the current processing rules and test a full month of new data in future. |
